@@ -20,6 +20,9 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    // 目标浏览器为现行 Chromium，去掉 modulepreload polyfill 与旧语法降级带来的额外首屏字节。
+    target: 'esnext',
+    modulePreload: false,
     rollupOptions: { input: { app: 'index.html', desk: 'desk.html' } },
     sourcemap: false,
   },

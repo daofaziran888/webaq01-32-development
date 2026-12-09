@@ -77,3 +77,18 @@ export function getPhotosForPatrol(patrolRow: EntryRow): EntryRow[] {
     stations.some((code) => String(p['拍摄对象']).includes(code))
   )
 }
+
+// === 现场交接包（定义在独立分包里，巡查页按需加载） ===
+export {
+  PACKAGE_STATUS,
+  patrolNumberOf,
+  expandPatrolCodes,
+  createHandoverPackage,
+  exportHandoverPackage,
+  claimHandoverPackage,
+  claimUpdatedHandoverPackage,
+  completeHandoverRecheck,
+  findHandoverPackages,
+  getAcceptedScope,
+  handoverOverview,
+} from './patrol-handover'

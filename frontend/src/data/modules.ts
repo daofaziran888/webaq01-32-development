@@ -1,6 +1,5 @@
 import type { ModuleMeta } from './types'
 
-// 工作台从此处读取各模块的字段、状态和可执行操作。
 export const MODULES: ModuleMeta[] = [
   {
     key: "station",
